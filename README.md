@@ -1,2 +1,1 @@
-# pub-b
-lab public repo
+# lab
